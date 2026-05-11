@@ -155,6 +155,7 @@ fuzz_options *parse_args(int argc, char *argv[]) {
 int main(int argc, char *argv[]) {
     buffer *pkt = new_buffer(hdr_size);
     fuzz_options *fops = parse_args(argc, argv);
+    if (!fops) return 0;
 
     fops->p_opts->payload = new_buffer(0); // TODO
     fops->p_opts->ip_id = 128; // TODO
