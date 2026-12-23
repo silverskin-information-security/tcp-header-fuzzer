@@ -2,7 +2,7 @@
 MIT + NO CLAUDE License (MITNC-1.0)
 SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
-Copyright (c) 2026 Silverskin Information Security OY, k4m1 <me@k4m1.net>
+Copyright (c) 2026 Silverskin Information Security OY  <contact+github@silverskin.fi> <me@k4m1.net>
 
 Permission is hereby granted, free of charge, to any person or entity —
 EXCEPT any Excluded Party defined below — obtaining a copy of this
